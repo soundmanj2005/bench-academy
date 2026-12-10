@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bench Academy</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -190,6 +195,8 @@ table.kit td.price{font-family:var(--f-mono);white-space:nowrap;font-variant-num
 .toast.show{opacity:1}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+</head>
+<body>
 
 <div class="wrap">
   <header class="top">
@@ -2946,3 +2953,5 @@ document.addEventListener("change",e=>{const c=e.target;if(c.dataset.step===unde
   const s=modState(S.mod);if(s.stepsDone===s.steps&&!S.done[m.id])toast("All lab steps done. Take the quiz, then mark complete");save()});
 setCourse(S.course);render();
 </script>
+</body>
+</html>
